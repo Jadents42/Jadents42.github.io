@@ -1,6 +1,6 @@
 ---
 title: "NASA VITAL Coastal Buoy Sensor Core"
-excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitoring platform. Won 1st place in ESET at the VPS Project Showcase."
+excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitoring platform. Won 1st place in ESET at the Virtual Project Showcase (VPS)."
 # TODO thumbnail: /images/portfolio/capstone-thumb.jpg
 collection: portfolio
 ---
@@ -11,7 +11,7 @@ collection: portfolio
 </div>
 -->
 
-**Award:** 1st place in ESET at the VPS Project Showcase
+**Award:** 1st place in ESET at the Virtual Project Showcase (VPS)
 
 The VITAL program puts sensor buoys along the coast to monitor water conditions. Several capstone teams worked on it, and I was the sensors lead for ours.
 
