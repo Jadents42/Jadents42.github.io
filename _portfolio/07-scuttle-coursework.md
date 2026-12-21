@@ -21,13 +21,13 @@ The robot runs three behaviors, from lowest to highest priority:
 - **Obstacle avoidance:** if the LiDAR sees something within a 60 degree cone in front of it, the robot backs up and turns away, overriding everything else. It backs up faster the closer the obstacle is.
 
 ### What I did
-- Wrote the camera side: an HSV color filter that picks out the chosen ball color and finds the ball in the frame.
-- Wrote the LiDAR obstacle detection, which picks out the nearest object, ignores anything behind the robot, and decides when something is close enough to avoid.
-- Tuned the HSV ranges, field of view, target width, and angle margin alongside the PID gains to cut down on overshoot and drifting.
+- Tuned the camera side: the HSV color ranges, field of view, target width, and angle margin, so the robot could reliably pick out the ball and line up on it.
+- Helped with the obstacle detection logic, the target detection logic, and testing the PID gains.
 
 ### Results
-- Avoided multiple obstacles and collected multiple balls in a single run
+- Picked up a ball, avoided an obstacle, and picked up a second ball in one run
 - Could be set to collect any one ball color at startup
+- Main limit was the camera's range: it could only go after a ball once it was close enough to see
 
 ### Tools
-Python, Raspberry Pi, OpenCV, SICK LiDAR, PID control
+Python, Raspberry Pi, OpenCV, Logitech C922 camera, SICK TiM561 LiDAR, PID control
