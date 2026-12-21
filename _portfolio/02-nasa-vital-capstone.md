@@ -20,6 +20,13 @@ The VITAL program puts sensor buoys along the coast to monitor water conditions.
 ### Tools
 STM32, STM32CubeIDE, KiCad, CANopen, LoRaWAN, GNSS, oscilloscope, multimeter
 
+### From our VPS video
+<div style="display:flex;gap:8px;margin-bottom:1em;">
+<div style="width:33%;text-align:center;font-size:0.85em;"><video src="/images/portfolio/video/capstone-chain.mp4" poster="/images/portfolio/video/capstone-chain.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video><em>Packs daisy chain to the core</em></div>
+<div style="width:33%;text-align:center;font-size:0.85em;"><video src="/images/portfolio/video/capstone-plugin.mp4" poster="/images/portfolio/video/capstone-plugin.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video><em>Plugging a pack into the chain</em></div>
+<div style="width:33%;text-align:center;font-size:0.85em;"><video src="/images/portfolio/video/capstone-sensor.mp4" poster="/images/portfolio/video/capstone-sensor.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video><em>Live readings on the dashboard</em></div>
+</div>
+
 ### Hardware
 <div style="display:flex;gap:8px;">
 <img src="/images/portfolio/capstone-core.jpg" alt="Sensor core board" style="width:33%;border-radius:4px;">
