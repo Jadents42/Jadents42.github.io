@@ -1,12 +1,12 @@
 ---
 title: "UR3e Industrial Arm (Coursework)"
-excerpt: "Lab coursework programming palletizing and continuous path moves on a UR3e arm.<br/><img src='/images/portfolio/ur3e-card2.jpg' width='45.6%'>"
+excerpt: "Lab coursework programming palletizing and continuous path moves on a UR3e arm.<br/><img src='/images/portfolio/ur3e-card2.jpg' width='43.3%'>"
 collection: portfolio
 ---
 
 <div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
-<video src="/images/portfolio/video/ur3e-sorting.mp4" poster="/images/portfolio/video/ur3e-sorting.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
-<video src="/images/portfolio/video/ur3e-conveyor.mp4" poster="/images/portfolio/video/ur3e-conveyor.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/ur3e-sorting.mp4" poster="/images/portfolio/video/ur3e-sorting.jpg" autoplay muted loop playsinline style="width:31.5%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/ur3e-conveyor.mp4" poster="/images/portfolio/video/ur3e-conveyor.jpg" autoplay muted loop playsinline style="width:31.5%;border-radius:4px;"></video>
 </div>
 <p style="text-align:center;"><em>Drawing, stacking, and conveyor pick and place (sped up 8x).</em></p>
 

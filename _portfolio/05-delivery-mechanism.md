@@ -27,12 +27,12 @@ Undergraduate research in the Controls and Mechatronics Research Lab. The mechan
 - Wrote most of the control code: software limits, simultaneous rail and servo moves, a position tracker, and a keyboard jog teach pendant.
 
 ### Redesign
-<img src="/images/portfolio/marco-redesign.jpg" alt="Rebuilt leadscrew frame before the covers went on" width="80%" style="display:block;margin:0 auto;">
+<img src="/images/portfolio/marco-redesign.jpg" alt="Rebuilt leadscrew frame before the covers went on" width="72%" style="display:block;margin:0 auto;">
 <p style="text-align:center;"><em>The rebuilt frame with the leadscrew actuators and servos, before the covers went on.</em></p>
 
 ### Electrical upgrade
 <div style="display:flex;gap:8px;align-items:flex-start;justify-content:center;">
-<img src="/images/portfolio/marco-elec-before.jpg" alt="Original electronics" style="width:42.5%;border-radius:4px;">
-<img src="/images/portfolio/marco-elec-after.jpg" alt="Upgraded electronics" style="width:42.5%;border-radius:4px;">
+<img src="/images/portfolio/marco-elec-before.jpg" alt="Original electronics" style="width:40.4%;border-radius:4px;">
+<img src="/images/portfolio/marco-elec-after.jpg" alt="Upgraded electronics" style="width:40.4%;border-radius:4px;">
 </div>
 <p style="text-align:center;"><em>Left: the original prototype, with L298N drivers and a breadboard for the encoders. Right: the overhaul, with higher current H-bridges, a dedicated servo power rail, and terminal block power distribution.</em></p>
