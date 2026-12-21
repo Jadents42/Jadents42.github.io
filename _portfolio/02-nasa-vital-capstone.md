@@ -16,13 +16,13 @@ The VITAL program puts sensor buoys along the coast to monitor water conditions.
 - Our team designed 2 custom boards and built 9: a sensor core with a LoRa radio, GNSS, and SD logging, with sensor packs that daisy chain to the core over a CANopen bus.
 - Got the sensors, CAN bus, and LoRaWAN working on the boards. Set up the test bench and helped develop the schematics with our PCB designer.
 - Brought up both boards: developed and debugged the firmware, probed the boards to track down faults, and fixed connector, power, and sensor issues that guided the hardware rework. Worked with our telemetry developer to get the data to the dashboard, with 3 sensor cores running as a network of LoRaWAN nodes.
+- Calibrated all the sensors and made the test solutions to check them against.
 
 <img src="/images/portfolio/capstone-bench.jpg" alt="Test bench during board bring-up" width="100%">
 <p style="text-align:center;"><em>The test bench during bring-up: cores and packs spread out, wired, and talking before they went on the stand.</em></p>
 
 ### Results
 - The sensor core, two sensor packs, and the LoRaWAN gateway ran end to end on the bench, with every sensor responding live on the dashboard
-- pH and conductivity calibrated against reference solutions
 
 ### Tools
 STM32, STM32CubeIDE, KiCad, CANopen, LoRaWAN, GNSS, oscilloscope, multimeter
