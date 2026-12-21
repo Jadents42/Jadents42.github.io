@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm Jaden. I am passionate about building robots.
+Hi, I'm Jaden and I am passionate about building robots.
 
 I just finished my BS in Mechatronics Engineering Technology at Texas A&M and in Spring 2027 I'm starting my MS in Mechanical Engineering there, building pipe inspection robots and the systems that collect their data.
 
