@@ -20,3 +20,10 @@ Undergraduate research in the Controls and Mechatronics Research Lab, building t
 <p style="text-align:center;"><em>The rebuilt frame with the leadscrew actuators and servos, before the covers went on.</em></p>
 
 <img src="/images/portfolio/marco-side.jpg" alt="Leadscrew actuators under the cover" width="100%">
+
+### Electrical upgrade
+<div style="display:flex;gap:8px;align-items:flex-start;">
+<img src="/images/portfolio/marco-elec-before.jpg" alt="Original electronics" style="width:50%;border-radius:4px;">
+<img src="/images/portfolio/marco-elec-after.jpg" alt="Upgraded electronics" style="width:50%;border-radius:4px;">
+</div>
+<p style="text-align:center;"><em>Before and after: breadboard wiring replaced with a mounted control board, higher current motor drivers, and labeled power distribution.</em></p>
