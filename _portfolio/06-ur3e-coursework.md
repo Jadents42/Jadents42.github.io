@@ -1,6 +1,6 @@
 ---
 title: "UR3e Industrial Arm (Coursework)"
-excerpt: "Lab coursework programming palletizing and continuous path moves on a UR3e arm.<br/><img src='/images/portfolio/ur3e-card2.jpg' width='43.3%'>"
+excerpt: "Lab coursework programming palletizing and continuous path moves on a UR3e arm.<br/><img src='/images/portfolio/ur3e-card2.jpg' width='41.1%'>"
 collection: portfolio
 ---
 
