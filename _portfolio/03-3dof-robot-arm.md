@@ -1,6 +1,6 @@
 ---
 title: "3-DOF Robot Arm"
-excerpt: "A 3-DOF arm I built and programmed from scratch, with hand-derived kinematics and smooth spline paths. It draws shapes on paper.<br/><img src='/images/portfolio/arm-card6.jpg' width='45%'>"
+excerpt: "A 3-DOF arm I built and programmed from scratch, with hand-derived kinematics and smooth spline paths. It draws shapes on paper.<br/><img src='/images/portfolio/arm-card7.jpg' width='45%'>"
 collection: portfolio
 ---
 
