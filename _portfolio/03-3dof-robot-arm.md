@@ -4,7 +4,7 @@ excerpt: "A 3-DOF arm I built and programmed from scratch, with hand-derived kin
 collection: portfolio
 ---
 
-<video src="/images/portfolio/video/arm-drawing.mp4" poster="/images/portfolio/video/arm-drawing.jpg" autoplay muted loop playsinline style="width:37.5%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
+<video src="/images/portfolio/video/arm-drawing.mp4" poster="/images/portfolio/video/arm-drawing.jpg" autoplay muted loop playsinline style="width:35.6%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
 <p style="text-align:center;"><em>The arm drawing shapes on paper (sped up 4x).</em></p>
 
 Final project for MXET 345 (Numerical Methods). The goal was to control the arm with math instead of raw position commands.
