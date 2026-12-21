@@ -4,7 +4,7 @@ excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitorin
 collection: portfolio
 ---
 
-<img src="/images/portfolio/capstone-stand3.jpg" alt="Sensor core and sensor packs on the test stand" width="80%" style="display:block;margin:0 auto;">
+<img src="/images/portfolio/capstone-stand3.jpg" alt="Sensor core and sensor packs on the test stand" width="72%" style="display:block;margin:0 auto;">
 <p style="text-align:center;"><em>The full system on the test stand: sensor cores and daisy chained sensor packs on the rail.</em></p>
 
 **Award:** 1st place in ESET at the Virtual Project Showcase (VPS)
