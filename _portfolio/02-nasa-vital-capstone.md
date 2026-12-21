@@ -35,10 +35,10 @@ STM32, STM32CubeIDE, KiCad, CANopen, LoRaWAN, GNSS, oscilloscope, multimeter
 </div>
 
 ### Hardware
-<div style="display:flex;gap:8px;">
+<div style="display:flex;gap:8px;align-items:flex-start;">
 <img src="/images/portfolio/capstone-core.jpg" alt="Sensor core board" style="width:33%;border-radius:4px;">
 <img src="/images/portfolio/capstone-pack.jpg" alt="Sensor pack board" style="width:33%;border-radius:4px;">
-<img src="/images/portfolio/capstone-linked.jpg" alt="Core and pack linked" style="width:33%;border-radius:4px;">
+<img src="/images/portfolio/capstone-linked2.jpg" alt="Core and pack linked" style="width:33%;border-radius:4px;">
 </div>
 <p style="text-align:center;"><em>The sensor core (LoRa, GNSS, SD), a sensor pack, and the two talking over CAN.</em></p>
 
