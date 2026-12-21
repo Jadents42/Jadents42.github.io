@@ -12,22 +12,21 @@ collection: portfolio
 <div style="width:calc(33% - 6px);text-align:center;font-size:0.85em;"><iframe src="https://www.youtube.com/embed/4lgOXVAmsAQ?autoplay=1&mute=1&loop=1&playlist=4lgOXVAmsAQ&controls=0&modestbranding=1&playsinline=1" allow="autoplay" style="width:100%;aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe><br><em>Testing the limits</em></div>
 </div>
 
-Final project for MXET 300 (Mechatronics I), spring 2025, with a team of three. You tell the robot what color golf ball to look for, and it finds those balls and drives over them, catching them in a 3D printed corral that hangs under the chassis. We built on the course's example code for the LiDAR, camera, and drive.
+
+MXET 300 final project, spring 2025, team of three. Pick a ball color, and the robot finds those golf balls, drives over them, and catches them in a corral under the chassis.
 
 ### How it works
-The robot runs three behaviors, from lowest to highest priority:
-- **Roaming:** drives in a slow circle, scanning for balls and obstacles.
-- **Tracking:** when the camera spots a ball of the chosen color, it drives straight at it until the ball fills the frame, which means it has driven over it and caught it. Then it goes back to roaming.
-- **Obstacle avoidance:** if the LiDAR sees something within a 60 degree cone in front of it, the robot backs up and turns away, overriding everything else. It backs up faster the closer the obstacle is.
+- **Roam:** circles slowly, scanning for balls and obstacles.
+- **Track:** spots a ball with the camera and drives over it.
+- **Avoid:** LiDAR sees something ahead, the robot backs off and turns away. Overrides everything else.
 
 ### What I did
-- Tuned the camera side: the HSV color ranges, field of view, target width, and angle margin, so the robot could reliably pick out the ball and line up on it.
-- Helped with the obstacle detection logic, the target detection logic, and testing the PID gains.
+- Built out the vision side: HSV filtering, field of view, target width, and angle margin, so the robot locks onto the right ball and lines up on it.
+- Worked on the obstacle detection logic, target detection logic, and PID tuning.
 
 ### Results
-- Picked up a ball, avoided an obstacle, and picked up a second ball in one run
-- Could be set to collect any one ball color at startup
-- Main limit was the camera's range: it could only go after a ball once it was close enough to see
+- Picks up a ball, dodges an obstacle, and grabs the next one in a single run
+- Collects any ball color you set at startup
 
 ### Tools
-Python, Raspberry Pi, OpenCV, Logitech C922 camera, SICK TiM561 LiDAR, PID control
+Python, Raspberry Pi, OpenCV, Logitech C922, SICK TiM561 LiDAR, PID control
