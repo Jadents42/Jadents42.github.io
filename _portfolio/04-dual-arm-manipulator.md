@@ -1,6 +1,6 @@
 ---
 title: "Dual-Arm Mobile Manipulator"
-excerpt: "Programmed a dual-arm mobile manipulator for leak detection, with both 6-DOF arms moving together and a matching simulation in Gazebo and RViz.<br/><img src='/images/portfolio/robiduo-card2.jpg' width='48.5%'>"
+excerpt: "Programmed a dual-arm mobile manipulator for leak detection, with both 6-DOF arms moving together and a matching simulation in Gazebo and RViz.<br/><img src='/images/portfolio/robiduo-card2.jpg' width='38.8%'>"
 collection: portfolio
 ---
 
