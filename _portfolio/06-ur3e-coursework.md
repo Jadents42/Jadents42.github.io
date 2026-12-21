@@ -5,8 +5,8 @@ collection: portfolio
 ---
 
 <div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
-<video src="/images/portfolio/video/ur3e-conveyor.mp4" poster="/images/portfolio/video/ur3e-conveyor.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 <video src="/images/portfolio/video/ur3e-sorting.mp4" poster="/images/portfolio/video/ur3e-sorting.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/ur3e-conveyor.mp4" poster="/images/portfolio/video/ur3e-conveyor.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 </div>
 <p style="text-align:center;"><em>Pick and place off the conveyor and sorting blocks by color (sped up 8x).</em></p>
 
