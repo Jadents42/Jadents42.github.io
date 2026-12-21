@@ -35,7 +35,7 @@ May 2026 to present · PI: Dr. Xingyong Song
 ## Projects
 
 **[NASA VITAL Coastal Buoy Sensor Core](/portfolio/02-nasa-vital-capstone/)** · Capstone, 1st Place ESET at VPS  
-Sensors lead on a $1.2M NASA funded platform. Integrated the sensors, CANopen bus, and LoRaWAN, set up the test bench, and brought up and debugged both custom boards.
+Sensors lead on a $1.2M NASA funded platform. Got the sensors, CANopen bus, and LoRaWAN working, set up the test bench, and brought up and debugged both custom boards.
 
 **[Custom 3-DOF Robot Arm](/portfolio/03-3dof-robot-arm/)**  
 Built from scratch. Derived the kinematics with Product of Exponentials, solved IK to within 1 mm, and drew shapes with smooth spline paths.

@@ -11,7 +11,7 @@ Hi, I'm Jaden. I am passionate about building robots.
 
 I just finished my BS in Mechatronics Engineering Technology at Texas A&M and in Spring 2027 I'm starting my MS in Mechanical Engineering there, building pipe inspection robots and the systems that collect their data.
 
-I'm a student technician at the Center for Infrastructure Renewal, where most of my time goes into pipeline inspection robots. I designed and built a 4-inch pipe crawler that runs entirely off one PoE Ethernet cable. I also brought up a dual-arm mobile manipulator for pipeline leak detection, on the real robot and in simulation.
+I'm a student technician at the Center for Infrastructure Renewal, where most of my time goes into pipeline inspection robots. I designed and built a 4-inch pipe crawler that runs entirely off one PoE Ethernet cable. I also programmed a dual-arm mobile manipulator for leak detection, on the real robot and in simulation.
 
 Before that, I was sensors lead on a NASA funded coastal buoy capstone that took 1st in ESET, and I built a 3-DOF arm from scratch that draws shapes with kinematics I worked out by hand.
 
