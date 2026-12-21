@@ -4,11 +4,13 @@ excerpt: "A small autonomous robot that finds a ball with a camera and drives ov
 collection: portfolio
 ---
 
-<div style="display:flex;gap:8px;justify-content:center;">
-<video src="/images/portfolio/video/scuttle-balls.mp4" poster="/images/portfolio/video/scuttle-balls.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
-<video src="/images/portfolio/video/scuttle-avoid.mp4" poster="/images/portfolio/video/scuttle-avoid.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
+<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:1em;">
+<iframe src="https://www.youtube.com/embed/N7wYSPgyTos" style="width:calc(33% - 6px);aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/VQ_0ICbLJsg" style="width:calc(33% - 6px);aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/4lgOXVAmsAQ" style="width:calc(33% - 6px);aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/_zA_ZooSei0" style="width:calc(33% - 6px);aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/TYcYg46tQR0" style="width:calc(33% - 6px);aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe>
 </div>
-<p style="text-align:center;"><em>Left: driving to a ball using the HSV color filter. Right: LiDAR obstacle avoidance.</em></p>
 
 Course project, April 2025.
 
