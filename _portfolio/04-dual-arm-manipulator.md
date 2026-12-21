@@ -23,8 +23,8 @@ This project is on hold so I can focus on the pipe crawler. Leaks are rare, so a
 ROS Noetic, Gazebo, RViz, URDF, Python, RealMan arms
 
 ### Simulation
-<video src="/images/portfolio/video/robiduo-rviz-tracking.mp4" poster="/images/portfolio/video/robiduo-rviz-tracking.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/robiduo-rviz-tracking.mp4" poster="/images/portfolio/video/robiduo-rviz-tracking.jpg" autoplay muted loop playsinline style="width:85%;display:block;margin:0 auto;border-radius:4px;"></video>
 *Moving the real arm by hand while the RViz model follows it.*
 
-<video src="/images/portfolio/video/robiduo-gazebo-patrol.mp4" poster="/images/portfolio/video/robiduo-gazebo-patrol.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/robiduo-gazebo-patrol.mp4" poster="/images/portfolio/video/robiduo-gazebo-patrol.jpg" autoplay muted loop playsinline style="width:85%;display:block;margin:0 auto;border-radius:4px;"></video>
 *The robot model in Gazebo, with the patrol map in RViz (sped up 2x).*
