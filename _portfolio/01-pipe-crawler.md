@@ -1,6 +1,6 @@
 ---
 title: "4-Inch Pipe Inspection Crawler"
-excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch pipes. Power, video, and control all run over one 50 ft Ethernet cable.<br/><img src='/images/portfolio/crawler-thumb.jpg'>"
+excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch pipes. Power, video, and control all run over one 50 ft Ethernet cable.<br/><img src='/images/portfolio/crawler-thumb.jpg' width='60%'>"
 collection: portfolio
 ---
 
@@ -29,4 +29,11 @@ Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 
 <img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="100%">
 
-I also run testing on a vertical-climbing pipe crawler built by the University of Michigan for our lab.
+### Field testing with the University of Michigan crawler
+Our lab also works with the University of Michigan on a vertical-climbing pipe crawler they built. I helped test and debug it, including field runs in steel pipe.
+
+<video src="/images/portfolio/video/field-3146.mp4" poster="/images/portfolio/video/field-3146.jpg" autoplay muted loop playsinline style="width:100%;margin-bottom:8px;border-radius:4px;"></video>
+<div style="display:flex;gap:8px;">
+<video src="/images/portfolio/video/field-6484.mp4" poster="/images/portfolio/video/field-6484.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/field-3149.mp4" poster="/images/portfolio/video/field-3149.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
+</div>
