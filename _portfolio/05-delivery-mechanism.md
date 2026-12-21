@@ -15,4 +15,8 @@ Undergraduate research in the Controls and Mechatronics Research Lab, building t
 - Rebuilt the mechanism with 8 leadscrew linear actuators and 4 servos.
 - The leadscrews let it resize for different boxes, stack them, and push them off for delivery without needing a gantry.
 
+### Redesign
+<img src="/images/portfolio/marco-redesign.jpg" alt="Rebuilt leadscrew frame before the covers went on" width="100%">
+<p style="text-align:center;"><em>The rebuilt frame with the leadscrew actuators and servos, before the covers went on.</em></p>
+
 <img src="/images/portfolio/marco-side.jpg" alt="Leadscrew actuators under the cover" width="100%">
