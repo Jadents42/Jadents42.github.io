@@ -29,11 +29,15 @@ Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 
 <img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="100%">
 
-### Field testing with the University of Michigan crawler
-Our lab also works with the University of Michigan on a vertical-climbing pipe crawler they built. I helped test and debug it, including field runs in steel pipe.
+Because the treads splay out to meet the wall, the same crawler drives on flat ground and works across a range of pipe sizes, not just one diameter.
 
-<video src="/images/portfolio/video/field-3146.mp4" poster="/images/portfolio/video/field-3146.jpg" autoplay muted loop playsinline style="width:100%;margin-bottom:8px;border-radius:4px;"></video>
+<video src="/images/portfolio/video/field-6484.mp4" poster="/images/portfolio/video/field-6484.jpg" autoplay muted loop playsinline style="width:60%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
+<p style="text-align:center;"><em>My crawler on a live test in steel pipe.</em></p>
+
+### Testing the University of Michigan crawler
+Our lab also works with the University of Michigan, who built their own pipe crawler. Theirs is made only for 4-inch pipe, but it is better at climbing vertical runs and taking turns. Testing and debugging it taught me a lot about how to design these robots.
+
 <div style="display:flex;gap:8px;">
-<video src="/images/portfolio/video/field-6484.mp4" poster="/images/portfolio/video/field-6484.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/field-3146.mp4" poster="/images/portfolio/video/field-3146.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
 <video src="/images/portfolio/video/field-3149.mp4" poster="/images/portfolio/video/field-3149.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
 </div>
