@@ -9,38 +9,42 @@ redirect_from:
 
 {% include base_path %}
 
-Download my full resume [here](/files/resume.pdf).
+<a href="/files/resume.pdf" class="btn btn--primary">Download Resume (PDF)</a>
 
-Education
-======
-* B.S. in Mechatronics Engineering Technology, Texas A&M University, expected December 2026
-  * Minor in Embedded Systems
-  * Greater Texas Foundation Aggie Scholar
-  * GPA: 3.3
+## Education
 
-Experience
-======
-* July 2026 -- Present: Research Technician, Center for Infrastructure Renewal, Texas A&M
-  * PI: Dr. Chenglin Wu
-  * Brought an autonomous pipeline leak detection system online on a dual-arm mobile manipulator
-  * Full coordinated control of both 6-DOF arms, grippers, and mobile base
-  * Designing a custom 4-inch pipe inspection crawler
+**MS Mechanical Engineering (Thesis)**, Texas A&M University  
+Starting Spring 2027, expected December 2028  
+Thesis research in robotic manipulation
 
-* May 2026 -- Present: Undergraduate Researcher, Controls and Mechatronics Research Lab, Texas A&M
-  * PI: Dr. Xingyong Song
-  * Rebuilt a modular package delivery mechanism for an autonomous vehicle platform
+**BS Mechatronics Engineering Technology**, Texas A&M University  
+December 2026 · Minor in Embedded Systems
 
-* January 2026 -- Present: Sensors Lead, NASA VITAL Capstone Project
-  * $1.2M NASA-funded coastal monitoring platform
-  * Sensor selection, PCB design in KiCad, STM32 firmware
+## Experience
 
-Skills
-======
-* Robotics & Controls: ROS1/ROS2, Gazebo, RViz, SLAM, motion planning, forward/inverse kinematics, YOLOv8, OpenCV
-* Design & Fabrication: Fusion 360, SolidWorks, KiCad, PCB layout, 3D printing
-* Embedded: STM32, ESP32, Raspberry Pi, FreeRTOS, bare metal, I2C, SPI, UART, ADC, PWM
-* Programming: Python, C, C++, Assembly
+**Student Technician**, Center for Infrastructure Renewal, Texas A&M  
+July 2026 to present · PI: Dr. Chenglin Wu
+- Designed and built a 4-inch [pipe inspection crawler](/portfolio/01-pipe-crawler/) with custom TPU treads, differential steering, and a splay mechanism that braces the treads against the pipe wall
+- Ran all power and data over one 50 ft PoE Ethernet tether, with live video and control at full length
+- Got a [dual-arm mobile manipulator](/portfolio/04-dual-arm-manipulator/) sweeping a gas sensor along pipe for leak detection, on the real robot and in Gazebo and RViz
 
-Projects
-======
-See my [portfolio](/portfolio/) for full project write-ups, including a 3-DOF robotic arm built from scratch with a hand-derived kinematics solver.
+**Undergraduate Researcher**, Controls and Mechatronics Research Lab, Texas A&M  
+May 2026 to present · PI: Dr. Xingyong Song
+- Rebuilt a [modular package delivery mechanism](/portfolio/05-delivery-mechanism/) for an autonomous vehicle, coordinating 8 leadscrew actuators and 4 servos so it resizes, stacks, and delivers boxes without a gantry
+
+## Projects
+
+**[NASA VITAL Coastal Buoy Sensor Core](/portfolio/02-nasa-vital-capstone/)** · Capstone, 1st Place ESET at VPS  
+Sensors lead on a $1.2M NASA funded platform. Integrated the sensors, CANopen bus, and LoRaWAN, set up the test bench, and brought up and debugged both custom boards.
+
+**[Custom 3-DOF Robot Arm](/portfolio/03-3dof-robot-arm/)**  
+Built from scratch. Derived the kinematics with Product of Exponentials, solved IK to within 1 mm, and drew shapes with smooth spline paths.
+
+**[UR3e Industrial Arm](/portfolio/06-ur3e-coursework/)** · **[SCUTTLE Golf Ball Collector](/portfolio/07-scuttle-coursework/)**
+
+## Skills
+
+**Programming:** Python, C, C++, ARM Assembly  
+**Robotics & Controls:** ROS1, ROS2, Gazebo, RViz, URDF, SLAM, kinematics, screw theory, motion planning, trajectory generation, PID, OpenCV, YOLOv8  
+**Design & Fabrication:** mechanism design, Fusion 360, SolidWorks, Onshape, KiCad, PCB bring-up and debugging, 3D printing  
+**Embedded:** STM32, ESP32, RP2040, Raspberry Pi, FreeRTOS, CAN/CANopen, LoRaWAN, PoE, I2C, SPI, UART, oscilloscope, soldering

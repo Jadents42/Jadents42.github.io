@@ -1,17 +1,18 @@
 ---
 title: "UR3e Industrial Arm (Coursework)"
-excerpt: "Lab coursework programming palletizing and continuous path moves on a UR3e arm."
-# TODO thumbnail: /images/portfolio/ur3e-thumb.jpg
+excerpt: "Lab coursework programming palletizing and continuous path moves on a UR3e arm.<br/><img src='/images/portfolio/ur3e-card.jpg' width='60%'>"
 collection: portfolio
 ---
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/UR3E_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
+<div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
+<video src="/images/portfolio/video/ur3e-conveyor.mp4" poster="/images/portfolio/video/ur3e-conveyor.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/ur3e-sorting.mp4" poster="/images/portfolio/video/ur3e-sorting.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 </div>
--->
+<p style="text-align:center;"><em>Pick and place off the conveyor and sorting blocks by color (sped up 8x).</em></p>
 
-Guided lab work for a robotics course.
+Robotics course lab work on a UR3e 6-DOF arm with a gripper.
 
-- Programmed palletizing, depalletizing, stacking, and continuous path moves on a UR3e 6-DOF arm with a gripper.
-- Used both the native controller and Python over ROS 2 Humble.
+- Programmed palletizing, depalletizing, stacking, and continuous path moves.
+- Ran it from the native controller and from Python over ROS 2 Humble.
+
+<img src="/images/portfolio/ur3e-stack.jpg" alt="UR3e stacking blocks" width="60%" style="display:block;margin:0 auto;">

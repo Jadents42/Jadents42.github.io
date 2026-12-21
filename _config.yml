@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Jaden Solorzano"
   pronouns         :
-  bio              : "MS Mechanical Engineering<br>BS Mechatronics Engineering Technology<br>Focused on robotics: controls, mechanisms, and sensors."
+  bio              : "MS Mechanical Engineering '28<br>BS Mechatronics Engineering Technology '26<br>Focused on robotics: controls, mechanisms, and sensors."
   location         : "College Station, TX"
   employer         : "Texas A&M University"
   uri              :
@@ -124,7 +124,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
