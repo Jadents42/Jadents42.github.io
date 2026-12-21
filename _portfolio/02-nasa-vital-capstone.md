@@ -1,6 +1,6 @@
 ---
 title: "NASA VITAL Coastal Buoy Sensor Core"
-excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitoring platform. Won 1st place in ESET at the Virtual Project Showcase (VPS).<br/><img src='/images/portfolio/capstone-card.jpg' width='50%'>"
+excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitoring platform. Won 1st place in ESET at the Virtual Project Showcase (VPS).<br/><img src='/images/portfolio/capstone-card2.jpg' width='60%'>"
 collection: portfolio
 ---
 
