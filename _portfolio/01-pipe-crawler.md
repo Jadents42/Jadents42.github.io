@@ -15,7 +15,7 @@ Inspecting a small pipe from the inside usually means an expensive commercial cr
 
 ### Results
 - Drives the full 50 ft tether length inside the pipe with live video and remote control
-- About $284 to reproduce, with every 3D printed part costing under $8 combined
+- About $284 in parts to reproduce
 - Being written up as a journal paper with my PI
 
 ### Tools
