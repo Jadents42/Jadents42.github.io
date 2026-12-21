@@ -27,7 +27,7 @@ Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 </div>
 *Left: differential steering on the floor. Right: the live camera feed from inside a dark pipe.*
 
-<img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="75%" style="display:block;margin:0 auto;">
+<img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="67.5%" style="display:block;margin:0 auto;">
 
 Because the treads splay out to meet the wall, the same crawler drives on flat ground and works across a range of pipe sizes, not just one diameter.
 
