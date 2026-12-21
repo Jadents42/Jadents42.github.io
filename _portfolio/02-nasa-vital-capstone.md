@@ -1,15 +1,11 @@
 ---
 title: "NASA VITAL Coastal Buoy Sensor Core"
-excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitoring platform. Won 1st place in ESET at the Virtual Project Showcase (VPS)."
-# TODO thumbnail: /images/portfolio/capstone-thumb.jpg
+excerpt: "Senior capstone. Sensors lead on a $1.2M NASA funded coastal monitoring platform. Won 1st place in ESET at the Virtual Project Showcase (VPS).<br/><img src='/images/portfolio/capstone-card.jpg' width='50%'>"
 collection: portfolio
 ---
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/CAPSTONE_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
-</div>
--->
+<img src="/images/portfolio/capstone-stand.jpg" alt="Sensor core and sensor packs on the test stand" width="100%">
+<p style="text-align:center;"><em>The full system on the test stand: sensor cores and daisy chained sensor packs on the rail.</em></p>
 
 **Award:** 1st place in ESET at the Virtual Project Showcase (VPS)
 
@@ -24,6 +20,13 @@ The VITAL program puts sensor buoys along the coast to monitor water conditions.
 ### Tools
 STM32, STM32CubeIDE, KiCad, CANopen, LoRaWAN, GNSS, oscilloscope, multimeter
 
-<!-- TODO: add image, then remove these comment markers
-<img src="/images/portfolio/capstone-boards.jpg" alt="Sensor core and sensor pack boards" width="100%">
--->
+### Hardware
+<div style="display:flex;gap:8px;">
+<img src="/images/portfolio/capstone-core.jpg" alt="Sensor core board" style="width:33%;border-radius:4px;">
+<img src="/images/portfolio/capstone-pack.jpg" alt="Sensor pack board" style="width:33%;border-radius:4px;">
+<img src="/images/portfolio/capstone-linked.jpg" alt="Core and pack linked" style="width:33%;border-radius:4px;">
+</div>
+<p style="text-align:center;"><em>The sensor core (LoRa, GNSS, SD), a sensor pack, and the two talking over CAN.</em></p>
+
+<img src="/images/portfolio/capstone-basestation.jpg" alt="Base station receiving live LoRa packets" width="100%">
+<p style="text-align:center;"><em>The base station receiving live sensor data over LoRa, including readings from a pack that reached the core over CAN.</em></p>
