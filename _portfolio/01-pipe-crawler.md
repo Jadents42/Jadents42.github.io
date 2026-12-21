@@ -1,7 +1,6 @@
 ---
 title: "4-Inch Pipe Inspection Crawler"
-excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch pipes. Power, video, and control all run over one 50 ft Ethernet cable."
-# TODO thumbnail: /images/portfolio/crawler-thumb.jpg
+excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch pipes. Power, video, and control all run over one 50 ft Ethernet cable.<br/><img src='/images/portfolio/crawler-thumb.jpg'>"
 collection: portfolio
 ---
 
@@ -26,8 +25,6 @@ Inspecting a small pipe from the inside usually means an expensive commercial cr
 ### Tools
 Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 
-<!-- TODO: add image, then remove these comment markers
-<img src="/images/portfolio/crawler-cad.jpg" alt="Crawler CAD model" width="100%">
--->
+<img src="/images/portfolio/crawler-side.jpg" alt="Side view of the crawler showing the treads and splay arms" width="100%">
 
 I also run testing on a vertical-climbing pipe crawler built by the University of Michigan for our lab.
