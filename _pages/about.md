@@ -7,10 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I'm a mechatronics engineer finishing my BS at Texas A&M in December 2026, with a minor in Embedded Systems. I work on robots that manipulate and move through the physical world — arms, hands, and mobile systems — rather than ones that just drive or fly.
+I build robots, mostly the kind that grab things and fit into tight spaces: arms, grippers, and crawlers.
 
-Right now I'm a student technician at the Center for Infrastructure Renewal, where I got a dual-arm mobile manipulator running autonomous pipeline inspection from the ground up — full coordinated control of both 6-DOF arms, the grippers, and the mobile base, plus a Gazebo simulation I'm extending toward autonomous corrosion detection. I'm also building a custom pipe inspection crawler, and I lead the sensors team on a $1.2M NASA-funded coastal monitoring capstone.
+I finished my BS in Mechatronics Engineering Technology at Texas A&M in December 2026, with a minor in Embedded Systems. In Spring 2027 I start my MS in Mechanical Engineering there, with thesis research in robotic manipulation.
 
-Outside of research, I built a 3-DOF robotic arm from scratch — deriving the kinematics by hand and writing my own motion planning — because I wanted to understand the math underneath the tools, not just use them.
+At the Center for Infrastructure Renewal I work on pipeline inspection. I designed and built a 4-inch pipe crawler that runs entirely off one Ethernet cable, and I got a dual-arm mobile manipulator sweeping a gas sensor along pipe, on the real robot and in simulation.
 
-I'm applying to graduate school for Spring 2027 to keep going deeper into manipulation and robotic mechanism design. Take a look at my [portfolio](/portfolio/) for the details, or my [resume](/files/resume.pdf) for the short version.
+Before that I was sensors lead on a NASA funded coastal buoy capstone that took 1st in ESET, and I built a 3-DOF arm from scratch that draws shapes using kinematics I derived myself.
+
+I like owning the whole stack: the mechanism, the electronics, the firmware, and the control on top.
+
+Projects are in my [portfolio](/portfolio/). Short version is my [resume](/files/resume.pdf).
