@@ -10,10 +10,18 @@ collection: portfolio
 </div>
 <p style="text-align:center;"><em>Left: loading a box (2x). Right: the leadscrews moving the box through the mechanism (4x).</em></p>
 
-Undergraduate research in the Controls and Mechatronics Research Lab, building the delivery mechanism for the MARCO autonomous vehicle.
+Undergraduate research in the Controls and Mechatronics Research Lab. The mechanism rides on MARCO, the lab's autonomous delivery robot. I took over the prototype from an earlier thesis, tore it down with one other student, and rebuilt it.
 
-- Rebuilt the mechanism with 8 leadscrew linear actuators and 4 servos.
-- The leadscrews let it resize for different boxes, stack them, and push them off for delivery without needing a gantry.
+### How it works
+- Leadscrew driven partitions slide to fit each box, so it holds different sizes with no manual setup.
+- Servo pushers on each side grip the box, and the rails slide it out the side for delivery. No gantry or robot arm.
+- 12 actuators total: 8 leadscrew linear actuators and 4 servos, run from a Raspberry Pi and STM32 Blackpills.
+
+### What I did
+- Rebuilt it with new motor mounts, collars, belt spacers, and reworked guide rails so the dividers stop binding.
+- Swapped motors and fixed the mounting to kill belt skip. Push time dropped from about 95 s to 20 s, and it now pushes a 22 lb box.
+- Overhauled the electrical system: higher current H-bridges, a dedicated 5V 10A servo rail, a second STM32, and limit switches for homing.
+- Wrote most of the control code: software limits, simultaneous rail and servo moves, a position tracker, and a keyboard jog teach pendant.
 
 ### Redesign
 <img src="/images/portfolio/marco-redesign.jpg" alt="Rebuilt leadscrew frame before the covers went on" width="100%">
@@ -26,4 +34,4 @@ Undergraduate research in the Controls and Mechatronics Research Lab, building t
 <img src="/images/portfolio/marco-elec-before.jpg" alt="Original electronics" style="width:50%;border-radius:4px;">
 <img src="/images/portfolio/marco-elec-after.jpg" alt="Upgraded electronics" style="width:50%;border-radius:4px;">
 </div>
-<p style="text-align:center;"><em>Before and after: breadboard wiring replaced with a mounted control board, higher current motor drivers, and labeled power distribution.</em></p>
+<p style="text-align:center;"><em>Left: the original prototype, with L298N drivers and a breadboard for the encoders. Right: the overhaul, with higher current H-bridges, a dedicated servo power rail, and terminal block power distribution.</em></p>
