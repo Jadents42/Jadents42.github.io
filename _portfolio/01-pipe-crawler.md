@@ -18,6 +18,8 @@ Inspecting a small pipe from the inside usually means an expensive commercial cr
 - About $284 in parts to reproduce
 - Being written up as a journal paper with my PI
 
+**Next:** a version 2 with a low-light camera and a laser profiler to measure the pipe wall.
+
 ### Tools
 Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 
