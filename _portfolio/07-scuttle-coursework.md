@@ -1,6 +1,6 @@
 ---
 title: "SCUTTLE Ball Collector (Coursework)"
-excerpt: "A small autonomous robot that finds a ball with a camera and drives over to collect it.<br/><img src='/images/portfolio/scuttle-thumb.jpg' width='60%'>"
+excerpt: "A small autonomous robot that finds a ball with a camera and drives over to collect it.<br/><img src='/images/portfolio/scuttle-top.jpg' width='50%'>"
 collection: portfolio
 ---
 
