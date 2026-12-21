@@ -13,7 +13,7 @@ I just finished my BS in Mechatronics Engineering Technology at Texas A&M and in
 
 I'm a student technician at the Center for Infrastructure Renewal, where most of my time goes into pipeline inspection robots. I designed and built a 4-inch pipe crawler that runs entirely off one PoE Ethernet cable. I also programmed a dual-arm mobile manipulator for leak detection, on the real robot and in simulation.
 
-For my senior capstone, I was sensors lead on a NASA funded coastal buoy project that took 1st in ESET. I also built a 3-DOF arm from scratch that draws shapes with kinematics I worked out by hand.
+For my senior capstone, I was sensors lead on a NASA funded coastal buoy project that took 1st in ESET. I also built a 3-DOF arm from scratch that draws shapes using kinematics, interpolation, and splines.
 
 My favorite part of this work is that it touches everything: the mechanism, the electronics, the firmware, and the control. I like being the one who can chase a problem through all of it.
 
