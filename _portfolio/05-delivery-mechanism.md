@@ -1,6 +1,6 @@
 ---
 title: "Modular Package Delivery Mechanism"
-excerpt: "Rebuilt a package delivery mechanism for an autonomous vehicle that resizes to fit different boxes.<br/><img src='/images/portfolio/marco-card2.jpg' width='40%'>"
+excerpt: "Rebuilt a package delivery mechanism for an autonomous vehicle that resizes to fit different boxes.<br/><img src='/images/portfolio/marco-card3.jpg' width='50%'>"
 collection: portfolio
 ---
 
