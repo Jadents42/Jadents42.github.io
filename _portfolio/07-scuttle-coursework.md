@@ -7,7 +7,7 @@ collection: portfolio
 <img src="/images/portfolio/scuttle-side.jpg" alt="SCUTTLE with camera and LiDAR" width="70%" style="display:block;margin:0 auto 1em;">
 <video src="/images/portfolio/video/scuttle-capture.mp4" poster="/images/portfolio/video/scuttle-capture.jpg" autoplay muted loop playsinline style="width:35%;display:block;margin:0 auto 1em;border-radius:4px;"></video>
 
-MXET 300 final project, spring 2025, team of three. Pick a ball color, and the robot finds those golf balls, drives over them, and catches them in a corral under the chassis.
+MXET 300 final project, spring 2025, team of three. Pick a ball color, and the robot uses its camera to find those golf balls, drives over them, and catches them in a corral under the chassis, while LiDAR keeps it from running into anything.
 
 <div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
 <div style="width:32%;text-align:center;font-size:0.85em;"><iframe src="https://www.youtube.com/embed/_zA_ZooSei0?autoplay=1&mute=1&loop=1&playlist=_zA_ZooSei0&controls=0&modestbranding=1&playsinline=1" allow="autoplay" style="width:100%;aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe><br><em>Green ball run</em></div>
