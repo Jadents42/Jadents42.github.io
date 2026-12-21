@@ -1,8 +1,10 @@
 ---
 title: "SCUTTLE Golf Ball Collector (Coursework)"
-excerpt: "A SCUTTLE robot that roams, spots golf balls of a chosen color with its camera, and drives over them to collect them while avoiding obstacles with LiDAR.<br/><img src='/images/portfolio/scuttle-card5.jpg' width='60%'>"
+excerpt: "A SCUTTLE robot that roams, spots golf balls of a chosen color with its camera, and drives over them to collect them while avoiding obstacles with LiDAR.<br/><img src='/images/portfolio/scuttle-card4.jpg' width='60%'>"
 collection: portfolio
 ---
+
+<img src="/images/portfolio/scuttle-side.jpg" alt="SCUTTLE with camera and LiDAR" width="70%" style="display:block;margin:0 auto 1em;">
 
 MXET 300 final project, spring 2025, team of three. Pick a ball color, and the robot finds those golf balls, drives over them, and catches them in a corral under the chassis.
 
