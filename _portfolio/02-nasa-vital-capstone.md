@@ -19,6 +19,7 @@ The VITAL program puts sensor buoys along the coast to monitor water conditions.
 
 <img src="/images/portfolio/capstone-bench.jpg" alt="Test bench during board bring-up" width="100%">
 <p style="text-align:center;"><em>The test bench during bring-up: cores and packs spread out, wired, and talking before they went on the stand.</em></p>
+
 ### Results
 - The sensor core, two sensor packs, and the LoRaWAN gateway ran end to end on the bench, with every sensor responding live on the dashboard
 - pH and conductivity calibrated against reference solutions
