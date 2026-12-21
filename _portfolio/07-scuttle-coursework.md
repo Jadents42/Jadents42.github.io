@@ -4,7 +4,6 @@ excerpt: "A SCUTTLE robot that roams, spots golf balls of a chosen color with it
 collection: portfolio
 ---
 
-<img src="/images/portfolio/scuttle-side.jpg" alt="SCUTTLE with camera and LiDAR" width="70%" style="display:block;margin:0 auto 1em;">
 <video src="/images/portfolio/video/scuttle-capture.mp4" poster="/images/portfolio/video/scuttle-capture.jpg" autoplay muted loop playsinline style="width:35%;display:block;margin:0 auto 1em;border-radius:4px;"></video>
 
 MXET 300 final project, spring 2025, team of three. Pick a ball color, and the robot uses its camera to find those golf balls, drives over them, and catches them in a corral under the chassis, while LiDAR keeps it from running into anything.
