@@ -25,6 +25,6 @@ Inspecting a small pipe from the inside usually means an expensive commercial cr
 ### Tools
 Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 
-<img src="/images/portfolio/crawler-side.jpg" alt="Side view of the crawler showing the treads and splay arms" width="100%">
+<img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="100%">
 
 I also run testing on a vertical-climbing pipe crawler built by the University of Michigan for our lab.
