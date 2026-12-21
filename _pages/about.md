@@ -15,7 +15,7 @@ I'm a student technician at the Center for Infrastructure Renewal, where most of
 
 For my senior capstone, I was sensors lead on a NASA funded coastal buoy project that took 1st in ESET. I also built a 3-DOF arm from scratch that draws shapes with kinematics I worked out by hand.
 
-My favorite part of this work is that it touches everything: the mechanism, the electronics, the firmware, and the control on top. I like being the one who can chase a problem through all of it.
+My favorite part of this work is that it touches everything: the mechanism, the electronics, the firmware, and the control. I like being the one who can chase a problem through all of it.
 
 I've worked across software, electronics, CAD, 3D printing, and controls, and I'm comfortable in all of them. Where I want to go deeper is mechanical design and optimization: building mechanisms around the task for manipulation, grasping, and walking, and making the hardware and the control work as one system.
 
