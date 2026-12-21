@@ -7,13 +7,13 @@ collection: portfolio
 <img src="/images/portfolio/marco-partitions.jpg" alt="Leadscrew partitions and servo pushers" width="75%" style="display:block;margin:0 auto 0.5em;">
 <p style="text-align:center;"><em>The partitions ride on leadscrews, with a servo pusher at the base of each one.</em></p>
 
+Undergraduate research in the Controls and Mechatronics Research Lab. The mechanism rides on MARCO, the lab's autonomous delivery robot. I took over the prototype from an earlier thesis, tore it down with one other student, and rebuilt it.
+
 <div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
 <video src="/images/portfolio/video/marco-loading.mp4" poster="/images/portfolio/video/marco-loading.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 <video src="/images/portfolio/video/marco-actuators.mp4" poster="/images/portfolio/video/marco-actuators.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 </div>
 <p style="text-align:center;"><em>Left: loading a box (2x). Right: the leadscrews moving the box through the mechanism (4x).</em></p>
-
-Undergraduate research in the Controls and Mechatronics Research Lab. The mechanism rides on MARCO, the lab's autonomous delivery robot. I took over the prototype from an earlier thesis, tore it down with one other student, and rebuilt it.
 
 ### How it works
 - Leadscrew driven partitions slide to fit each box, so it holds different sizes with no manual setup.
@@ -29,7 +29,6 @@ Undergraduate research in the Controls and Mechatronics Research Lab. The mechan
 ### Redesign
 <img src="/images/portfolio/marco-redesign.jpg" alt="Rebuilt leadscrew frame before the covers went on" width="100%">
 <p style="text-align:center;"><em>The rebuilt frame with the leadscrew actuators and servos, before the covers went on.</em></p>
-
 
 ### Electrical upgrade
 <div style="display:flex;gap:8px;align-items:flex-start;">
