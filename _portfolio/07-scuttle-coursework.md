@@ -12,7 +12,7 @@ collection: portfolio
 <div style="width:calc(33% - 6px);text-align:center;font-size:0.85em;"><iframe src="https://www.youtube.com/embed/4lgOXVAmsAQ?autoplay=1&mute=1&loop=1&playlist=4lgOXVAmsAQ&controls=0&modestbranding=1&playsinline=1" allow="autoplay" style="width:100%;aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe><br><em>Testing the limits</em></div>
 </div>
 
-Final project for MXET 300 (Mechatronics I), spring 2025, with a team of three. You tell the robot what color golf ball to look for, and it finds those balls and drives over them, catching them in a 3D printed corral that hangs under the chassis.
+Final project for MXET 300 (Mechatronics I), spring 2025, with a team of three. You tell the robot what color golf ball to look for, and it finds those balls and drives over them, catching them in a 3D printed corral that hangs under the chassis. We built on the course's example code for the LiDAR, camera, and drive.
 
 ### How it works
 The robot runs three behaviors, from lowest to highest priority:
