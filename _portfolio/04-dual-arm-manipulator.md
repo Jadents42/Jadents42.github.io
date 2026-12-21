@@ -13,9 +13,11 @@ collection: portfolio
 Research at the Center for Infrastructure Renewal. The goal is a robot that patrols a pipeline and sweeps a gas sensor along it to find leaks.
 
 ### What I did
-- Got both 6-DOF arms and their grippers moving at the same time, using joint and Cartesian moves (MoveJ, MoveL, MoveP).
-- Built a model of the robot (URDF) so it runs in Gazebo and RViz, with the simulated arm following the real one.
+- Got both 6-DOF arms, the grippers, and the base moving together, using joint and Cartesian moves (MoveJ, MoveL, MoveP). The vendor setup only controlled one arm at a time.
+- The robot only came with models of the individual arms, so I combined everything into one full robot model (URDF) in RViz and Gazebo, with the simulation following the real robot.
 - Set up a patrol path in Gazebo as the starting point for autonomous inspection.
+
+This project is on hold so I can focus on the pipe crawler. Leaks are rare, so a crawler that inspects the inside of the pipe is the more practical tool.
 
 ### Tools
 ROS Noetic, Gazebo, RViz, URDF, Python, RealMan arms
