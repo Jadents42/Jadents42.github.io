@@ -4,7 +4,7 @@ excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch
 collection: portfolio
 ---
 
-<video src="/images/portfolio/video/crawler-pipe.mp4" poster="/images/portfolio/video/crawler-pipe.jpg" autoplay muted loop playsinline style="width:65%;display:block;margin:0 auto 1em;border-radius:4px;"></video>
+<video src="/images/portfolio/video/crawler-pipe.mp4" poster="/images/portfolio/video/crawler-pipe.jpg" autoplay muted loop playsinline style="width:49%;display:block;margin:0 auto 1em;border-radius:4px;"></video>
 
 Inspecting a small pipe from the inside usually means an expensive commercial crawler. I designed and built one that fits a 4-inch pipe for about $284 in parts.
 
