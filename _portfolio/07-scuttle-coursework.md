@@ -1,15 +1,14 @@
 ---
 title: "SCUTTLE Ball Collector (Coursework)"
-excerpt: "A small autonomous robot that finds a ball with a camera and drives over to collect it."
-# TODO thumbnail: /images/portfolio/scuttle-thumb.jpg
+excerpt: "A small autonomous robot that finds a ball with a camera and drives over to collect it.<br/><img src='/images/portfolio/scuttle-thumb.jpg' width='60%'>"
 collection: portfolio
 ---
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/SCUTTLE_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
+<div style="display:flex;gap:8px;justify-content:center;">
+<video src="/images/portfolio/video/scuttle-balls.mp4" poster="/images/portfolio/video/scuttle-balls.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/scuttle-avoid.mp4" poster="/images/portfolio/video/scuttle-avoid.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 </div>
--->
+<p style="text-align:center;"><em>Left: driving to a ball using the HSV color filter. Right: LiDAR obstacle avoidance.</em></p>
 
 Course project, April 2025.
 
