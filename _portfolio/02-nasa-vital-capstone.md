@@ -42,5 +42,5 @@ STM32, STM32CubeIDE, KiCad, CANopen, LoRaWAN, GNSS, oscilloscope, multimeter
 </div>
 <p style="text-align:center;"><em>The sensor core (LoRa, GNSS, SD), a sensor pack, and the two talking over CAN.</em></p>
 
-<img src="/images/portfolio/capstone-basestation.jpg" alt="Base station receiving live LoRa packets" width="100%">
+<img src="/images/portfolio/capstone-basestation.jpg" alt="Base station receiving live LoRa packets" width="80%" style="display:block;margin:0 auto;">
 <p style="text-align:center;"><em>The base station receiving live LoRa packets with none lost and successfully POSTing them to the dashboard, including readings from a pack that reached the core over CAN.</em></p>
