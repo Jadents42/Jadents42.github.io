@@ -10,7 +10,7 @@ collection: portfolio
 <video src="/images/portfolio/video/robiduo-turning.mp4" poster="/images/portfolio/video/robiduo-turning.jpg" autoplay muted loop playsinline style="width:33%;border-radius:4px;"></video>
 </div>
 
-Research at the Center for Infrastructure Renewal. The goal is a robot that patrols a pipeline and sweeps a gas sensor along it to find leaks.
+I programmed this dual-arm mobile manipulator at the Center for Infrastructure Renewal for pipeline leak detection.
 
 ### What I did
 - Got both 6-DOF arms, the grippers, and the base moving together, using joint and Cartesian moves (MoveJ, MoveL, MoveP). The vendor setup only controlled one arm at a time.
