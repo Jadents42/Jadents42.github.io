@@ -26,7 +26,7 @@ December 2026 · Minor in Embedded Systems
 July 2026 to present · PI: Dr. Chenglin Wu
 - Designed and built a 4-inch [pipe inspection crawler](/portfolio/01-pipe-crawler/) with custom TPU treads, differential steering, and a splay mechanism that braces the treads against the pipe wall
 - Ran all power and data over one 50 ft PoE Ethernet tether, with live video and control at full length
-- Got a [dual-arm mobile manipulator](/portfolio/04-dual-arm-manipulator/) sweeping a gas sensor along pipe for leak detection, on the real robot and in Gazebo and RViz
+- Got a [dual-arm mobile manipulator](/portfolio/04-dual-arm-manipulator/) running for pipeline leak detection, with both arms, the grippers, and the base moving together, plus a model in Gazebo and RViz
 
 **Undergraduate Researcher**, Controls and Mechatronics Research Lab, Texas A&M  
 May 2026 to present · PI: Dr. Xingyong Song
