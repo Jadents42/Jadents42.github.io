@@ -27,7 +27,7 @@ MXET 300 final project, spring 2025, team of three. Pick a ball color, and the r
 
 ### Results
 - Picks up a ball, dodges an obstacle, and grabs the next one in a single run
-- Collects any ball color you set at startup
+- Collects any ball color you set at startup: orange, green, or red
 
 <div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
 <div style="width:32%;text-align:center;font-size:0.85em;"><iframe src="https://www.youtube.com/embed/4lgOXVAmsAQ?autoplay=1&mute=1&loop=1&playlist=4lgOXVAmsAQ&controls=0&modestbranding=1&playsinline=1" allow="autoplay" style="width:100%;aspect-ratio:9/16;border:0;border-radius:4px;" allowfullscreen></iframe><br><em>Back-to-back pickups</em></div>
