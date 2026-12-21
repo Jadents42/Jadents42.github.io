@@ -9,7 +9,7 @@ collection: portfolio
 
 **Award:** 1st place in ESET at the Virtual Project Showcase (VPS)
 
-NASA's VITAL program aims to create low cost buoys that can monitor coastal environmental conditions. The project spans 3 current teams and future teams. Our team built the sensor electronics and telemetry, and I was the sensors lead.
+NASA's VITAL program aims to create low cost buoys that can monitor coastal environmental conditions. The project spans 3 current teams and future teams. Our team built the sensor core electronics and telemetry, and I was the sensors lead.
 
 ### What I did
 - Picked the sensors and wrote the sensor requirements.
