@@ -9,7 +9,7 @@ collection: portfolio
 
 **Award:** 1st place in ESET at the Virtual Project Showcase (VPS)
 
-The VITAL program puts sensor buoys along the coast to monitor water conditions. Several capstone teams worked on it, and I was the sensors lead for ours.
+NASA's VITAL program wants cheap buoys monitoring coastal water. My team built the sensor electronics and telemetry, and I was the sensors lead.
 
 ### What I did
 - Picked the sensors and wrote the sensor requirements.
