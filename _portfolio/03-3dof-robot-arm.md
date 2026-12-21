@@ -1,15 +1,11 @@
 ---
 title: "3-DOF Robot Arm"
-excerpt: "A 3-DOF arm I built and programmed from scratch, with hand-derived kinematics and smooth spline paths. It draws shapes on paper."
-# TODO thumbnail: /images/portfolio/arm-thumb.jpg
+excerpt: "A 3-DOF arm I built and programmed from scratch, with hand-derived kinematics and smooth spline paths. It draws shapes on paper.<br/><img src='/images/portfolio/arm-thumb.jpg' width='60%'>"
 collection: portfolio
 ---
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/ARM_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
-</div>
--->
+<video src="/images/portfolio/video/arm-drawing.mp4" poster="/images/portfolio/video/arm-drawing.jpg" autoplay muted loop playsinline style="width:50%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
+<p style="text-align:center;"><em>The arm drawing shapes on paper (sped up 4x).</em></p>
 
 Final project for MXET 345 (Numerical Methods). The goal was to control the arm with math instead of raw position commands.
 
