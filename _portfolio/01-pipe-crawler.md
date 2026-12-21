@@ -31,7 +31,7 @@ Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 
 Because the treads splay out to meet the wall, the same crawler drives on flat ground and works across a range of pipe sizes, not just one diameter.
 
-<video src="/images/portfolio/video/field-6484.mp4" poster="/images/portfolio/video/field-6484.jpg" autoplay muted loop playsinline style="width:39%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
+<video src="/images/portfolio/video/field-6484.mp4" poster="/images/portfolio/video/field-6484.jpg" autoplay muted loop playsinline style="width:33%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
 <p style="text-align:center;"><em>My crawler on a live test in steel pipe.</em></p>
 
 ### Testing the University of Michigan crawler
