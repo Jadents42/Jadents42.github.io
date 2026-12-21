@@ -26,8 +26,8 @@ Final project for MXET 345 (Numerical Methods). The goal was to control the arm 
 
 ### More clips
 <div style="display:flex;gap:8px;justify-content:center;">
-<video src="/images/portfolio/video/arm-joints.mp4" poster="/images/portfolio/video/arm-joints.jpg" autoplay muted loop playsinline style="width:29.75%;border-radius:4px;"></video>
-<video src="/images/portfolio/video/arm-ovals.mp4" poster="/images/portfolio/video/arm-ovals.jpg" autoplay muted loop playsinline style="width:29.75%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/arm-joints.mp4" poster="/images/portfolio/video/arm-joints.jpg" autoplay muted loop playsinline style="width:31.25%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/arm-ovals.mp4" poster="/images/portfolio/video/arm-ovals.jpg" autoplay muted loop playsinline style="width:31.25%;border-radius:4px;"></video>
 </div>
 <p style="text-align:center;"><em>Left: a close-up of the joints moving. Right: testing the oval paths (sped up 2x).</em></p>
 
