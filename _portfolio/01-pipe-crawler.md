@@ -4,7 +4,7 @@ excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch
 collection: portfolio
 ---
 
-<video src="/images/portfolio/video/crawler-pipe.mp4" poster="/images/portfolio/video/crawler-pipe.jpg" autoplay muted loop playsinline style="width:100%;margin-bottom:1em;border-radius:4px;"></video>
+<video src="/images/portfolio/video/crawler-pipe.mp4" poster="/images/portfolio/video/crawler-pipe.jpg" autoplay muted loop playsinline style="width:65%;display:block;margin:0 auto 1em;border-radius:4px;"></video>
 
 Inspecting a small pipe from the inside usually means an expensive commercial crawler. I designed and built one that fits a 4-inch pipe for about $284 in parts.
 
@@ -27,7 +27,7 @@ Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
 </div>
 *Left: differential steering on the floor. Right: the live camera feed from inside a dark pipe.*
 
-<img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="100%">
+<img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="75%" style="display:block;margin:0 auto;">
 
 Because the treads splay out to meet the wall, the same crawler drives on flat ground and works across a range of pipe sizes, not just one diameter.
 
@@ -39,5 +39,5 @@ Our lab also works with the University of Michigan, who built their own pipe cra
 
 <div style="display:flex;gap:8px;">
 <video src="/images/portfolio/video/field-3146.mp4" poster="/images/portfolio/video/field-3146.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
-<video src="/images/portfolio/video/field-3149.mp4" poster="/images/portfolio/video/field-3149.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/field-3149.mp4" poster="/images/portfolio/video/field-3149.jpg" autoplay muted loop playsinline style="width:42.5%;border-radius:4px;"></video>
 </div>
