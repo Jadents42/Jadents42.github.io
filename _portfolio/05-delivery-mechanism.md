@@ -4,6 +4,9 @@ excerpt: "Rebuilt a package delivery mechanism for an autonomous vehicle that re
 collection: portfolio
 ---
 
+<img src="/images/portfolio/marco-partitions.jpg" alt="Leadscrew partitions and servo pushers" width="75%" style="display:block;margin:0 auto 0.5em;">
+<p style="text-align:center;"><em>The partitions ride on leadscrews, with a servo pusher at the base of each one.</em></p>
+
 <div style="display:flex;gap:8px;justify-content:center;margin:1em 0;">
 <video src="/images/portfolio/video/marco-loading.mp4" poster="/images/portfolio/video/marco-loading.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
 <video src="/images/portfolio/video/marco-actuators.mp4" poster="/images/portfolio/video/marco-actuators.jpg" autoplay muted loop playsinline style="width:35%;border-radius:4px;"></video>
