@@ -39,5 +39,5 @@ Our lab also works with the University of Michigan, who built their own pipe cra
 
 <div style="display:flex;gap:8px;">
 <video src="/images/portfolio/video/field-3146.mp4" poster="/images/portfolio/video/field-3146.jpg" autoplay muted loop playsinline style="width:50%;border-radius:4px;"></video>
-<video src="/images/portfolio/video/field-3149.mp4" poster="/images/portfolio/video/field-3149.jpg" autoplay muted loop playsinline style="width:42.5%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/field-3149.mp4" poster="/images/portfolio/video/field-3149.jpg" autoplay muted loop playsinline style="width:36%;border-radius:4px;"></video>
 </div>
