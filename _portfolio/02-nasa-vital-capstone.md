@@ -18,7 +18,7 @@ NASA's VITAL program aims to create low cost buoys that can monitor coastal envi
 - Brought up both boards: developed and debugged the firmware, probed the boards to track down faults, and fixed connector, power, and sensor issues that guided the hardware rework. Worked with our telemetry developer to get the data to the dashboard, with 3 sensor cores running as a network of LoRaWAN nodes.
 - Calibrated all the sensors and made the test solutions to check them against.
 
-<img src="/images/portfolio/capstone-bench.jpg" alt="Test bench during board bring-up" width="80%" style="display:block;margin:0 auto;">
+<img src="/images/portfolio/capstone-bench.jpg" alt="Test bench during board bring-up" width="72%" style="display:block;margin:0 auto;">
 <p style="text-align:center;"><em>The test bench during bring-up: cores and packs spread out, wired, and talking before they went on the stand.</em></p>
 
 ### Results
