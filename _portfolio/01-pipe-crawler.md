@@ -4,11 +4,7 @@ excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch
 collection: portfolio
 ---
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/CRAWLER_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
-</div>
--->
+<video src="/images/portfolio/video/crawler-pipe.mp4" poster="/images/portfolio/video/crawler-pipe.jpg" autoplay muted loop playsinline style="width:100%;margin-bottom:1em;border-radius:4px;"></video>
 
 Inspecting a small pipe from the inside usually means an expensive commercial crawler. I designed and built one that fits a 4-inch pipe for about $284 in parts.
 
@@ -24,6 +20,12 @@ Inspecting a small pipe from the inside usually means an expensive commercial cr
 
 ### Tools
 Radxa Zero 3E, RP2040, PoE, CAD, 3D printing (PLA+, PETG, TPU)
+
+<div style="display:flex;gap:8px;">
+<video src="/images/portfolio/video/crawler-steering.mp4" poster="/images/portfolio/video/crawler-steering.jpg" autoplay muted loop playsinline style="flex:1.78;min-width:0;border-radius:4px;"></video>
+<video src="/images/portfolio/video/crawler-camera.mp4" poster="/images/portfolio/video/crawler-camera.jpg" autoplay muted loop playsinline style="flex:0.94;min-width:0;border-radius:4px;"></video>
+</div>
+*Left: differential steering on the floor. Right: the live camera feed from inside a dark pipe.*
 
 <img src="/images/portfolio/crawler-splay.jpg" alt="Front view of the crawler with the treads splayed out" width="100%">
 
