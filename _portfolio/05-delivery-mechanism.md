@@ -27,7 +27,6 @@ Undergraduate research in the Controls and Mechatronics Research Lab. The mechan
 <img src="/images/portfolio/marco-redesign.jpg" alt="Rebuilt leadscrew frame before the covers went on" width="100%">
 <p style="text-align:center;"><em>The rebuilt frame with the leadscrew actuators and servos, before the covers went on.</em></p>
 
-<img src="/images/portfolio/marco-side.jpg" alt="Leadscrew actuators under the cover" width="100%">
 
 ### Electrical upgrade
 <div style="display:flex;gap:8px;align-items:flex-start;">
