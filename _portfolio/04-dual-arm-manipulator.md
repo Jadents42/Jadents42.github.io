@@ -4,11 +4,11 @@ excerpt: "Brought up a dual-arm mobile manipulator for pipeline leak detection, 
 collection: portfolio
 ---
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/ROBIDUO_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
+<div style="display:flex;gap:8px;margin-bottom:1em;">
+<video src="/images/portfolio/video/robiduo-gripper.mp4" poster="/images/portfolio/video/robiduo-gripper.jpg" autoplay muted loop playsinline style="width:33%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/robiduo-both-arms.mp4" poster="/images/portfolio/video/robiduo-both-arms.jpg" autoplay muted loop playsinline style="width:33%;border-radius:4px;"></video>
+<video src="/images/portfolio/video/robiduo-turning.mp4" poster="/images/portfolio/video/robiduo-turning.jpg" autoplay muted loop playsinline style="width:33%;border-radius:4px;"></video>
 </div>
--->
 
 Research at the Center for Infrastructure Renewal. The goal is a robot that patrols a pipeline and sweeps a gas sensor along it to find leaks.
 
@@ -20,8 +20,9 @@ Research at the Center for Infrastructure Renewal. The goal is a robot that patr
 ### Tools
 ROS Noetic, Gazebo, RViz, URDF, Python, RealMan arms
 
-<!-- TODO: add YouTube video ID, then remove these comment markers
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:1em;">
-<iframe src="https://www.youtube.com/embed/RVIZ_GAZEBO_VIDEO_ID" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
-</div>
--->
+### Simulation
+<video src="/images/portfolio/video/robiduo-rviz-tracking.mp4" poster="/images/portfolio/video/robiduo-rviz-tracking.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video>
+*Moving the real arm by hand while the RViz model follows it.*
+
+<video src="/images/portfolio/video/robiduo-gazebo-patrol.mp4" poster="/images/portfolio/video/robiduo-gazebo-patrol.jpg" autoplay muted loop playsinline style="width:100%;border-radius:4px;"></video>
+*The robot model in Gazebo, with the patrol map in RViz (sped up 2x).*
