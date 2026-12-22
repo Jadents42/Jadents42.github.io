@@ -9,14 +9,12 @@ redirect_from:
 
 Hi, I'm Jaden and I am passionate about building robots.
 
-I just finished my BS in Mechatronics Engineering Technology at Texas A&M and in Spring 2027 I'm starting my MS in Mechanical Engineering there, building pipe inspection robots and the systems that collect their data.
+I just finished my BS in Mechatronics Engineering Technology at Texas A&M, and I'm staying for my MS in Mechanical Engineering starting Spring 2027.
 
-I'm a student technician at the Center for Infrastructure Renewal, where most of my time goes into pipeline inspection robots. I designed and built a 4-inch pipe crawler that runs entirely off one PoE Ethernet cable. I also programmed a dual-arm mobile manipulator for leak detection, on the real robot and in simulation.
+I work on pipe inspection robots at the Center for Infrastructure Renewal. I designed and built a crawler that drives through 4-inch pipe, with power, video, and control all on one Ethernet cable. I also programmed a dual-arm mobile manipulator for leak detection, on the real robot and in simulation.
 
-For my senior capstone, I was sensors lead on a NASA funded coastal buoy project that took 1st in ESET. I also built a 3-DOF arm from scratch that draws shapes, working out the kinematics, interpolation, and splines by hand.
+For my senior capstone, I was sensors lead on a NASA funded coastal buoy project that took 1st in ESET. I also built a 3-DOF arm from scratch that draws shapes, and worked out the kinematics, interpolation, and splines by hand.
 
-My favorite part of this work is that it touches everything: the mechanism, the electronics, the firmware, and the control. I like being the one who can chase a problem through all of it.
-
-I've worked across software, electronics, CAD, 3D printing, and controls, and I'm comfortable in all of them. Where I want to go deeper is mechanical design and optimization: building mechanisms around the task for manipulation, grasping, and walking, and making the hardware and the control work as one system.
+I like building robots end to end, from the mechanism and electronics to the firmware and control. Next I want to go deeper on mechanical design, building mechanisms for manipulation, grasping, and walking.
 
 Take a look at my [portfolio](/portfolio/) to see the robots in action, or grab my [resume](/files/resume.pdf) for the short version.

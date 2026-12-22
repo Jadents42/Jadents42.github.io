@@ -6,7 +6,7 @@ collection: portfolio
 
 <video src="/images/portfolio/video/crawler-pipe.mp4" poster="/images/portfolio/video/crawler-pipe.jpg" autoplay muted loop playsinline style="width:100%;margin-bottom:1em;border-radius:4px;"></video>
 
-Inspecting a small pipe from the inside usually means an expensive commercial crawler. I designed and built one that fits a 4-inch pipe for about $284 in parts.
+I designed and built a crawler that inspects the inside of 4-inch pipe, for about $284 in parts.
 
 ### What I did
 - Designed the chassis, a custom sprocket and TPU tread profile, and a 0 to 45 degree splay mechanism that presses the treads against the pipe wall. The splay fixed a traction problem from the first pipe test.

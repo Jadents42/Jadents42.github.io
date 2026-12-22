@@ -7,7 +7,7 @@ collection: portfolio
 <video src="/images/portfolio/video/arm-drawing.mp4" poster="/images/portfolio/video/arm-drawing.jpg" autoplay muted loop playsinline style="width:32%;display:block;margin:0 auto 0.5em;border-radius:4px;"></video>
 <p style="text-align:center;"><em>The arm drawing shapes on paper (sped up 4x).</em></p>
 
-Final project for MXET 345 (Numerical Methods). The goal was to control the arm with math instead of raw position commands.
+Final project for MXET 345 (Numerical Methods). The goal was to give the arm a shape and have it work out the joint angles to draw it.
 
 ### What I did
 - Built the arm, including the mechanical design, power electronics, and embedded control.

@@ -15,7 +15,7 @@ redirect_from:
 
 **MS Mechanical Engineering (Thesis)**, Texas A&M University  
 Starting Spring 2027, expected December 2028  
-Thesis research in robotic manipulation
+Thesis research in pipe inspection robots
 
 **BS Mechatronics Engineering Technology**, Texas A&M University  
 December 2026 · Minor in Embedded Systems
@@ -38,7 +38,7 @@ May 2026 to present · PI: Dr. Xingyong Song
 Sensors lead on a $1.2M NASA funded platform. Got the sensors, CANopen bus, and LoRaWAN working, set up the test bench, and brought up and debugged both custom boards.
 
 **[Custom 3-DOF Robot Arm](/portfolio/03-3dof-robot-arm/)**  
-Built from scratch. Derived the kinematics with Product of Exponentials, solved IK to within 1 mm, and drew shapes with smooth spline paths.
+Built from scratch. Derived the kinematics with Product of Exponentials, solved IK to within 1 mm, and drew shapes with cubic spline paths.
 
 **[UR3e Industrial Arm](/portfolio/06-ur3e-coursework/)** · **[SCUTTLE Golf Ball Collector](/portfolio/07-scuttle-coursework/)**
 
