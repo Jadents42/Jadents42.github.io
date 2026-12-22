@@ -8,7 +8,15 @@ author_profile: true
 {% include base_path %}
 
 
+<div class="project-grid">
 {% for post in site.portfolio %}
-  {% include archive-single.html %}
+{% assign parts = post.excerpt | split: "<br/>" %}
+{% assign img = parts[1] | split: "src='" | last | split: "'" | first %}
+<a class="project-card" href="{{ base_path }}{{ post.url }}">
+<span class="project-card__image"><img src="{{ img }}" alt="{{ post.title }}"></span>
+<span class="project-card__title">{{ post.title }}</span>
+<span class="project-card__text">{{ parts[0] }}</span>
+</a>
 {% endfor %}
+</div>
 
