@@ -9,6 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
+<style>
+.archive p, .archive li { font-size: 0.88em; line-height: 1.5; }
+.archive li p { font-size: 1em; }
+.archive h2 { font-size: 1.2em; margin-top: 1.4em; }
+</style>
+
 <a href="/files/resume.pdf" class="btn btn--primary">Download Resume (PDF)</a>
 
 ## Education
@@ -35,12 +41,16 @@ May 2026 to present · PI: Dr. Xingyong Song
 ## Projects
 
 **[NASA VITAL Coastal Buoy Sensor Core](/portfolio/02-nasa-vital-capstone/)** · Capstone, 1st Place ESET at VPS  
-Sensors lead on a $1.2M NASA funded platform. Got the sensors, CANopen bus, and LoRaWAN working, set up the test bench, and brought up and debugged both custom boards.
+Sensors lead on a $1.2M NASA funded platform. Got the sensors, CANopen bus, and LoRaWAN working, set up the test bench, and debugged both custom boards.
 
 **[Custom 3-DOF Robot Arm](/portfolio/03-3dof-robot-arm/)**  
 Built from scratch. Derived the kinematics with Product of Exponentials, solved IK to within 1 mm, and drew shapes with cubic spline paths.
 
-**[UR3e Industrial Arm](/portfolio/06-ur3e-coursework/)** · **[SCUTTLE Golf Ball Collector](/portfolio/07-scuttle-coursework/)**
+**[UR3e Industrial Arm](/portfolio/06-ur3e-coursework/)** · Coursework  
+Programmed a UR3e with a team to play tic-tac-toe against a person over ROS 2, using a color sensor and a conveyor.
+
+**[SCUTTLE Golf Ball Collector](/portfolio/07-scuttle-coursework/)** · Coursework  
+Built the vision side of a robot that finds golf balls by color, collects them, and avoids obstacles with LiDAR.
 
 ## Skills
 
