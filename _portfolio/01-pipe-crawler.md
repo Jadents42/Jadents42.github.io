@@ -1,6 +1,6 @@
 ---
 title: "4-Inch Pipe Inspection Crawler"
-excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch pipes. Power, video, and control all run over one 50 ft Ethernet cable.<br/><img src='/images/portfolio/crawler-card.jpg' width='48%'>"
+excerpt: "A tracked crawler I designed and built to inspect the inside of 4-inch pipes. Power, video, and control all run over one Ethernet cable.<br/><img src='/images/portfolio/crawler-card.jpg' width='48%'>"
 collection: portfolio
 ---
 
