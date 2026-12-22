@@ -27,6 +27,12 @@ MXET 300 final project, spring 2025, team of three. Select a ball color, and the
 - Built out the vision side: HSV filtering, field of view, target width, and angle margin, so the robot locks onto the right ball and lines up on it.
 - Worked on the obstacle detection logic, target detection logic, and PID tuning.
 
+<div style="display:flex;gap:8px;justify-content:center;align-items:flex-start;margin:1em 0 0.4em;">
+<img src="/images/portfolio/scuttle-hsv-orange.png" alt="HSV filter tuned so only the orange ball shows" style="width:49%;border-radius:4px;">
+<img src="/images/portfolio/scuttle-hsv-green.png" alt="HSV filter tuned so only the green ball shows" style="width:49%;border-radius:4px;">
+</div>
+<p style="text-align:center;font-size:0.85em;"><em>Tuning the HSV filter so the camera only sees one ball color.</em></p>
+
 ### Results
 - Picks up a ball, dodges an obstacle, and grabs the next one in a single run
 - Collects any ball color you set at startup: orange, green, or red
