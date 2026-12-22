@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Jaden Solorzano"
   pronouns         :
-  bio              : "MS Mechanical Engineering '28<br>BS Mechatronics Engineering Technology '26<br>Focused on robotics: mechanisms, controls, and sensors."
+  bio              : "<span class='bio-degree'><span>MS Mechanical Engineering</span><span>'28</span></span><span class='bio-degree'><span>BS Mechatronics Engineering Technology</span><span>'26</span></span><span class='bio-focus'>Focused on robotics: mechanisms, controls, and sensors.</span>"
   location         : "College Station, TX"
   employer         : "Texas A&M University"
   uri              :

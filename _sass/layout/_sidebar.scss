@@ -322,3 +322,60 @@
     }
   }
 }
+
+/*
+   Cleaner profile block
+   ========================================================================== */
+
+.author__bio {
+  .bio-degree {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75em;
+    font-size: 0.9em;
+    line-height: 1.4;
+    margin-bottom: 0.3em;
+
+    span:last-child {
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+  }
+
+  .bio-focus {
+    display: block;
+    margin-top: 0.8em;
+    font-size: 0.9em;
+    line-height: 1.45;
+    opacity: 0.8;
+  }
+}
+
+.sidebar .author__urls {
+  li {
+    font-size: $type-size-6;
+    line-height: 1.5;
+  }
+
+  li {
+    margin: 0 0 0.45em;
+  }
+
+  li a {
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+  }
+
+  i {
+    color: inherit;
+  }
+}
+
+@include breakpoint($large) {
+  .sidebar .author__urls {
+    padding-top: 1em;
+    border-top: 1px solid var(--global-border-color);
+    border-radius: 0;
+  }
+}
