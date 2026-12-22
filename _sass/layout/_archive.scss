@@ -311,3 +311,23 @@
   font-size: $type-size-6;
   line-height: 1.5;
 }
+
+/* Light mode: stronger card borders and titles */
+
+html:not([data-theme="dark"]) {
+  .archive a.project-card {
+    border-color: #a9afb4;
+
+    &:hover {
+      border-color: #2f7f93;
+    }
+  }
+
+  .project-card__title {
+    color: #2f7f93;
+  }
+
+  .sidebar .author__urls {
+    border-top-color: #a9afb4;
+  }
+}
