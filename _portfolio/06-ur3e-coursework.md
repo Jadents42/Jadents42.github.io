@@ -15,6 +15,9 @@ Lab work for MXET 400 (Robotic Manipulators), spring 2026, on a UR3e 6-DOF arm w
 ### Tic-tac-toe robot
 Final project, team of three. The arm plays tic-tac-toe against a person, run from Python over ROS 2.
 
+<img src="/images/portfolio/ur3e-stack.jpg" alt="UR3e holding a block next to the tic-tac-toe board and conveyor" width="50%" style="display:block;margin:0 auto 0.4em;border-radius:4px;">
+<p style="text-align:center;"><em>The board is on the table behind the conveyor, and the color sensor is on the belt.</em></p>
+
 - The arm picks up a block and sets it in front of a color sensor. Red, green, or blue means it's the robot's turn. Brown means it's yours.
 - On its turn, the robot checks the board for a winning move or a block, then places the piece on that square.
 - On your turn, the conveyor clears the block and you type in your square.
@@ -37,4 +40,3 @@ First project, team of two, programmed on the UR teach pendant.
 ### Tools
 UR3e, PolyScope, ROS 2 Humble, MoveIt, Gazebo, RViz, Python
 
-<img src="/images/portfolio/ur3e-stack.jpg" alt="UR3e stacking blocks" width="60%" style="display:block;margin:0 auto;">
