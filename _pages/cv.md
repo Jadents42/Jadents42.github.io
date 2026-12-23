@@ -19,12 +19,9 @@ redirect_from:
 
 ## Education
 
-**MS Mechanical Engineering (Thesis)**, Texas A&M University  
-Starting Spring 2027, expected December 2028  
-Thesis research in pipe inspection robots
-
-**BS Mechatronics Engineering Technology**, Texas A&M University  
-December 2026 · Minor in Embedded Systems
+**Texas A&M University**  
+MS Mechanical Engineering, thesis track · Expected December 2028  
+BS Mechatronics Engineering Technology, minor in Embedded Systems · December 2026
 
 ## Experience
 
